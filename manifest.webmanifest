@@ -1,0 +1,37 @@
+{
+  "name": "Ritu-ঋতু — মাসিকের হিসাব",
+  "short_name": "Ritu-ঋতু",
+  "description": "বাংলায় মাসিক চক্রের হিসাব রাখার ব্যক্তিগত অ্যাপ। তথ্য শুধু নিজের ফোনে।",
+  "lang": "bn",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#e3e9f0",
+  "theme_color": "#2f6bff",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
